@@ -1,0 +1,14 @@
+[package]
+name = "hedge-types"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Zero-allocation fixed-point domain types, L2 VWAP depth-walk, and corporate action normalizers"
+
+[dependencies]
+serde = { workspace = true }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+serde_json = { workspace = true }

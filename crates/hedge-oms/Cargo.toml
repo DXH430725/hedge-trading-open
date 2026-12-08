@@ -1,0 +1,13 @@
+[package]
+name = "hedge-oms"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "SevenGatePreTradeGuard nanosecond pre-trade risk firewall and RegimeAdaptive dual-leg OMS state machine"
+
+[dependencies]
+hedge-types = { workspace = true }
+hedge-core = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
